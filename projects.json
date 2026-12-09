@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-08T16:07:36.635Z",
+  "generated": "2026-12-09T18:07:20.738Z",
   "user": "jamescamera",
   "projects": [
+    {
+      "slug": "yoshicamera",
+      "name": "Yoshicamera",
+      "note": "",
+      "url": "https://jamescamera.github.io/yoshicamera/",
+      "updated": "2026-12-09T17:58:29Z",
+      "archived": false,
+      "thumb": "thumbs/yoshicamera.jpg",
+      "clip": ""
+    },
+    {
+      "slug": "vermeer",
+      "name": "Vermeer",
+      "note": "",
+      "url": "https://jamescamera.github.io/vermeer/",
+      "updated": "2026-12-08T18:26:07Z",
+      "archived": false,
+      "thumb": "thumbs/vermeer.jpg",
+      "clip": ""
+    },
     {
       "slug": "tree",
       "name": "Tree",
       "note": "",
       "url": "https://jamescamera.github.io/tree/",
-      "updated": "2026-12-06T15:37:57Z",
+      "updated": "2026-12-08T18:20:44Z",
       "archived": false,
       "thumb": "thumbs/tree.jpg",
       "clip": ""
@@ -20,16 +40,6 @@
       "updated": "2026-11-28T20:35:45Z",
       "archived": false,
       "thumb": "thumbs/aisling.jpg",
-      "clip": ""
-    },
-    {
-      "slug": "yoshicamera",
-      "name": "Yoshicamera",
-      "note": "",
-      "url": "https://jamescamera.github.io/yoshicamera/",
-      "updated": "2026-11-26T13:53:40Z",
-      "archived": false,
-      "thumb": "thumbs/yoshicamera.jpg",
       "clip": ""
     },
     {
