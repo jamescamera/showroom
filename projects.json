@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-24T11:47:12.961Z",
+  "generated": "2026-12-25T11:45:01.578Z",
   "user": "jamescamera",
   "projects": [
     {
-      "slug": "yoshicamera",
-      "name": "Yoshicamera",
+      "slug": "face",
+      "name": "Face",
       "note": "",
-      "url": "https://jamescamera.github.io/yoshicamera/",
-      "updated": "2026-12-24T10:56:38Z",
+      "url": "https://jamescamera.github.io/face/",
+      "updated": "2026-12-25T09:43:10Z",
       "archived": false,
-      "thumb": "thumbs/yoshicamera.jpg",
+      "thumb": "thumbs/face.jpg",
       "clip": ""
     },
     {
@@ -17,19 +17,19 @@
       "name": "Tree",
       "note": "",
       "url": "https://jamescamera.github.io/tree/",
-      "updated": "2026-12-23T13:45:23Z",
+      "updated": "2026-12-24T13:50:19Z",
       "archived": false,
       "thumb": "thumbs/tree.jpg",
       "clip": ""
     },
     {
-      "slug": "face",
-      "name": "Face",
+      "slug": "yoshicamera",
+      "name": "Yoshicamera",
       "note": "",
-      "url": "https://jamescamera.github.io/face/",
-      "updated": "2026-12-22T21:46:38Z",
+      "url": "https://jamescamera.github.io/yoshicamera/",
+      "updated": "2026-12-24T12:24:07Z",
       "archived": false,
-      "thumb": "thumbs/face.jpg",
+      "thumb": "thumbs/yoshicamera.jpg",
       "clip": ""
     },
     {
