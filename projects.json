@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T11:21:20.313Z",
+  "generated": "2026-12-28T13:26:38.119Z",
   "user": "jamescamera",
   "projects": [
     {
@@ -7,7 +7,7 @@
       "name": "Face",
       "note": "",
       "url": "https://jamescamera.github.io/face/",
-      "updated": "2026-12-26T23:38:04Z",
+      "updated": "2026-12-27T23:16:35Z",
       "archived": false,
       "thumb": "thumbs/face.jpg",
       "clip": ""
@@ -17,19 +17,9 @@
       "name": "Tree",
       "note": "",
       "url": "https://jamescamera.github.io/tree/",
-      "updated": "2026-12-26T12:58:59Z",
+      "updated": "2026-12-27T13:13:01Z",
       "archived": false,
       "thumb": "thumbs/tree.jpg",
-      "clip": ""
-    },
-    {
-      "slug": "theslopes",
-      "name": "Theslopes",
-      "note": "Interactive architectural model of The Slopes, reconstructed from 1978 drawings.",
-      "url": "https://jamescamera.github.io/theslopes/",
-      "updated": "2026-12-25T16:12:17Z",
-      "archived": false,
-      "thumb": "thumbs/theslopes.jpg",
       "clip": ""
     },
     {
