@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-28T13:26:38.119Z",
+  "generated": "2026-12-29T12:52:06.277Z",
   "user": "jamescamera",
   "projects": [
+    {
+      "slug": "model-house",
+      "name": "Model House",
+      "note": "Interactive 3D model of a house",
+      "url": "https://jamescamera.github.io/model-house/",
+      "updated": "2026-12-29T12:21:26Z",
+      "archived": false,
+      "thumb": "thumbs/model-house.jpg",
+      "clip": ""
+    },
+    {
+      "slug": "tree",
+      "name": "Tree",
+      "note": "",
+      "url": "https://jamescamera.github.io/tree/",
+      "updated": "2026-12-28T16:34:50Z",
+      "archived": false,
+      "thumb": "thumbs/tree.jpg",
+      "clip": ""
+    },
     {
       "slug": "face",
       "name": "Face",
@@ -10,16 +30,6 @@
       "updated": "2026-12-27T23:16:35Z",
       "archived": false,
       "thumb": "thumbs/face.jpg",
-      "clip": ""
-    },
-    {
-      "slug": "tree",
-      "name": "Tree",
-      "note": "",
-      "url": "https://jamescamera.github.io/tree/",
-      "updated": "2026-12-27T13:13:01Z",
-      "archived": false,
-      "thumb": "thumbs/tree.jpg",
       "clip": ""
     },
     {
