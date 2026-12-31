@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-30T12:06:27.709Z",
+  "generated": "2026-12-31T12:35:09.794Z",
   "user": "jamescamera",
   "projects": [
+    {
+      "slug": "inner-library",
+      "name": "The Inner Library",
+      "note": "illustrated field guides to the Buddha, Zhuangzi, Carl Jung and Alan Watts.",
+      "url": "https://jamescamera.github.io/inner-library/",
+      "updated": "2026-12-31T11:57:43Z",
+      "archived": false,
+      "thumb": "thumbs/inner-library.jpg",
+      "clip": ""
+    },
+    {
+      "slug": "watts",
+      "name": "Watts",
+      "note": "An illustrated field guide to Alan Watts with twenty ideas, listening links and short experiments.",
+      "url": "https://jamescamera.github.io/watts/",
+      "updated": "2026-12-31T11:35:38Z",
+      "archived": false,
+      "thumb": "thumbs/watts.jpg",
+      "clip": ""
+    },
+    {
+      "slug": "jung",
+      "name": "Jung",
+      "note": "An illustrated field guide to 20 ideas from Carl Jung, with everyday examples, reflections and sources.",
+      "url": "https://jamescamera.github.io/jung/",
+      "updated": "2026-12-31T11:03:04Z",
+      "archived": false,
+      "thumb": "thumbs/jung.jpg",
+      "clip": ""
+    },
+    {
+      "slug": "tree",
+      "name": "Tree",
+      "note": "",
+      "url": "https://jamescamera.github.io/tree/",
+      "updated": "2026-12-30T14:17:03Z",
+      "archived": false,
+      "thumb": "thumbs/tree.jpg",
+      "clip": ""
+    },
     {
       "slug": "model-house",
       "name": "Model House",
@@ -10,16 +50,6 @@
       "updated": "2026-12-29T12:21:26Z",
       "archived": false,
       "thumb": "thumbs/model-house.jpg",
-      "clip": ""
-    },
-    {
-      "slug": "tree",
-      "name": "Tree",
-      "note": "",
-      "url": "https://jamescamera.github.io/tree/",
-      "updated": "2026-12-28T16:34:50Z",
-      "archived": false,
-      "thumb": "thumbs/tree.jpg",
       "clip": ""
     },
     {
