@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-31T12:35:09.794Z",
+  "generated": "2027-01-01T13:03:48.204Z",
   "user": "jamescamera",
   "projects": [
+    {
+      "slug": "yoshicamera",
+      "name": "Yoshicamera",
+      "note": "",
+      "url": "https://jamescamera.github.io/yoshicamera/",
+      "updated": "2026-12-31T19:50:14Z",
+      "archived": false,
+      "thumb": "thumbs/yoshicamera.jpg",
+      "clip": ""
+    },
+    {
+      "slug": "tree",
+      "name": "Tree",
+      "note": "",
+      "url": "https://jamescamera.github.io/tree/",
+      "updated": "2026-12-31T14:29:11Z",
+      "archived": false,
+      "thumb": "thumbs/tree.jpg",
+      "clip": ""
+    },
     {
       "slug": "inner-library",
       "name": "The Inner Library",
       "note": "illustrated field guides to the Buddha, Zhuangzi, Carl Jung and Alan Watts.",
       "url": "https://jamescamera.github.io/inner-library/",
-      "updated": "2026-12-31T11:57:43Z",
+      "updated": "2026-12-31T13:45:27Z",
       "archived": false,
       "thumb": "thumbs/inner-library.jpg",
       "clip": ""
@@ -33,16 +53,6 @@
       "clip": ""
     },
     {
-      "slug": "tree",
-      "name": "Tree",
-      "note": "",
-      "url": "https://jamescamera.github.io/tree/",
-      "updated": "2026-12-30T14:17:03Z",
-      "archived": false,
-      "thumb": "thumbs/tree.jpg",
-      "clip": ""
-    },
-    {
       "slug": "model-house",
       "name": "Model House",
       "note": "Interactive 3D model of a house",
@@ -60,16 +70,6 @@
       "updated": "2026-12-27T23:16:35Z",
       "archived": false,
       "thumb": "thumbs/face.jpg",
-      "clip": ""
-    },
-    {
-      "slug": "yoshicamera",
-      "name": "Yoshicamera",
-      "note": "",
-      "url": "https://jamescamera.github.io/yoshicamera/",
-      "updated": "2026-12-24T12:24:07Z",
-      "archived": false,
-      "thumb": "thumbs/yoshicamera.jpg",
       "clip": ""
     },
     {
